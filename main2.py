@@ -11,6 +11,7 @@ print("THE FACTORIAL OF 0:",factorial(0))
 print("THE FACTORIAL OF 1:",factorial(1))
 print("THE FACTORIAL OF 2:",factorial(2))
 print("THE FACTORIAL OF 5:",factorial(5))
+print("THE FACTORIAL OF 5:",factorial(10))
 
 
 
